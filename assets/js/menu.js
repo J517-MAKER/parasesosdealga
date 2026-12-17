@@ -257,18 +257,10 @@
     };
     notes.sort((a, b) => (parseDate(b.fecha) || 0) - (parseDate(a.fecha) || 0));
 
-    const title = $("postit-title");
-    const meta = $("postit-meta");
-    if (!notes.length) {
-        title.textContent = "Pronto habrá una nota aquí";
-        meta.textContent = "✏️ Estoy escribiendo…";
-    } else {
+    // Etiqueta "Nueva" en la tarjeta del bloc si la última nota tiene menos de 7 días
+    if (notes.length) {
         const last = parseDate(notes[0].fecha);
-        const fmt = last ? last.toLocaleDateString("es-MX", { day: "numeric", month: "long" }) : "";
         const days = last ? (Date.now() - last.getTime()) / 86400000 : 99;
-        const fresh = days < 7;
-        title.textContent = fresh ? "Tienes una nota nueva" : "Hay notas esperándote";
-        meta.textContent = `🔒 ${notes.length} ${notes.length === 1 ? "nota" : "notas"}${fmt ? ` · la última es del ${fmt}` : ""}`;
-        if (fresh) $("badge-new").hidden = false;
+        if (days < 7 && $("badge-new")) $("badge-new").hidden = false;
     }
 })();
