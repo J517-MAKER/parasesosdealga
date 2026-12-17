@@ -12,6 +12,16 @@
  */
 window.NOTAS = [
     {
+    fecha: "2026-12-17",
+    titulo: "Nadie entiende lo efímeros que son los momentos hasta que se convierten en recuerdos",
+    texto: "No quiero dejar de decirte lo mucho que te quiero, justamente porque sé que las cosas tienden a ser tan cortas. Guardo los momentos que vivo contigo y pienso a diario
+            en lo bello que es tener una compañera de vida como tú, me gustan tus ojos, tu risa, tu sonrisa, tu cabello, tus manos suaves, esos lunares 
+            que posan en tu cuello y ese lindo rostro; me gusta que te guste el sol y te ponga feliz, me gusta que te comas una hamburguesa
+            de la forma más peculiar y única posible, me gusta que te sonrojes con un inocente beso en la mejilla, me gustas tú y espero vivamos muchas
+            más cosas. Sé que uno nunca deja de conocer a una persona y por eso quiero conocerte y conocerte contigo las veces que hagan falta para que
+            sepas que te quiero."
+    },
+    {
         fecha: "2026-11-28",
         titulo: "Hola",
         texto: `“Lo siento, no pretendo cambiarte y no quiero hacerlo, si tu forma de ver las cosas es cargar
