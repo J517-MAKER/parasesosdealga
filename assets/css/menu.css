@@ -568,8 +568,9 @@ a.tile:active {
     inset: 0;
     border-radius: inherit;
     background:
-        linear-gradient(100deg, var(--blue-asta) 36%, rgba(36, 71, 107, 0.72) 60%, rgba(36, 71, 107, 0.28)),
-        url("../img/asta-sonrisa.webp") 78% 30% / cover no-repeat;
+        radial-gradient(circle at 85% 20%, rgba(242, 140, 40, 0.28), transparent 45%),
+        radial-gradient(circle at 70% 90%, rgba(94, 208, 204, 0.22), transparent 50%),
+        linear-gradient(135deg, var(--blue-asta), #1a3552);
     transition: transform 0.6s var(--ease-soft);
 }
 
