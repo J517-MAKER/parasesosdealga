@@ -12,6 +12,29 @@
  */
 window.NOTAS = [
     {
+        fecha: "2026-12-25",
+        titulo: "Carta a Santa Claus",
+        texto: ` Hoy es 25 de diciembre y me alegra tener a alguien como tú en mi vida. Eres única, eres especial y, ante mis ojos, eres la mujer que tanto soñé encontrar, porque tienes un bonito corazón que sabe dar amor, sabes escuchar y tienes una forma tan linda de ser paciente. Me agrada mucho que siempre tratas de estar alegre y me gustaría estar ahí para decírtelo. No me iré a ningún lado, porque no dudo para nada en estar contigo y en querer seguir pasando momentos juntos. Por favor, nunca te rindas, ni siquiera un poco.
+
+Te quiero por tu forma de ser.
+
+Te quiero por tu forma de querer.
+
+Te quiero por tu forma de comer una hamburguesa.
+
+Te quiero porque estás.
+
+Te quiero aunque me pegues en la panza para sacarme sonidos raros.
+
+Veo cada momento que hemos compartido y me hace querer vivir más cosas a tu lado. Esta vez la Navidad fue diferente: Santa leyó mi carta, y lo que le pedí fue esto:
+
+"Querido Santa: sé que no me he portado muy bien últimamente, pero si en ti está atender esta carta a pesar de lo antes dicho, hazme ir en contra de las probabilidades para encontrar a una mujer tan bella, pero también con un corazón enorme; que tenga unos ojos que me hagan adicto a ella, una risa extremadamente hermosa (¡cómo me fascina tu risa!), unas manos bien heladas que yo pueda calentar y unos labios tan adictivos. Pero, sobre todo, querido Santa, que sepa dejarse amar tan intensamente y que aguante que le diga a cada rato que la quiero."
+
+Poco a poco, la frase "te quiero" se va quedando más corta y deberías saber que te quiero con todo mi corazón. Estaré ahí en los buenos y en los malos momentos, solo si me dejas estar.
+
+Odio las palabras porque siento que les falta poder; me gustan más las acciones, por eso siempre trataré de demostrarte que estoy contigo. `
+    },
+    {
         fecha: "2026-12-17",
         titulo: "Nadie entiende lo efímeros que son los momentos hasta que se convierten en recuerdos",
         texto: `No quiero dejar de decirte lo mucho que te quiero, justamente porque sé que las cosas tienden a ser tan cortas. Guardo los momentos que vivo contigo y pienso a diario
